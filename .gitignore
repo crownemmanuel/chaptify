@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+*.egg-info/
+.env
+.chaptify_cache/
+.chaptify_tmp/
+*.mp4
+*_chapter.txt
+*_seo.txt
+source_chapter.txt
+source_seo.txt
